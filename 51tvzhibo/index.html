@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51tv直播在线观看免费版_高清体育赛事直播_多终端在线观看平台</title>
+<meta name="description" content="51tv直播在线观看免费版提供高清体育赛事与电视频道直播，支持手机、电脑、平板多终端在线观看，画质清晰、切换流畅，看直播选51tv。">
+<meta name="keywords" content="51tv直播,51tv直播在线观看免费版,高清体育直播,在线看电视直播">
+<meta name="theme-color" content="#0e3b6e">
+<meta property="og:title" content="51tv直播在线观看免费版_高清体育赛事直播">
+<meta property="og:description" content="51tv直播在线观看免费版，高清流畅的多终端在线直播观看体验。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0e3b6e;
+  --brand-2:#1a6fc4;
+  --accent:#f2a63b;
+  --accent-soft:#fdf1de;
+  --ink:#16222f;
+  --ink-soft:#4a5a6b;
+  --line:#dbe4ee;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(14,59,110,.09);
+  --shadow-hover:0 14px 34px rgba(14,59,110,.16);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.5rem,3.4vw,2.35rem)}
+h2{font-size:clamp(1.25rem,2.4vw,1.75rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(100% - 2rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:.5rem;top:.5rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px;flex-wrap:wrap;padding-block:.5rem}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.3rem;color:var(--brand);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;box-shadow:0 4px 12px rgba(26,111,196,.35)}
+.nav{margin-left:auto}
+.nav-list{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-list a{display:block;padding:.45rem .7rem;border-radius:8px;color:var(--ink-soft);font-size:.94rem}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.nav-toggle{display:none;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:9px;padding:.45rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer}
+.nav-toggle:hover{background:var(--accent-soft)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(150deg,#0a2b52 0%,#0e3b6e 45%,#1a6fc4 100%);color:#fff;padding:clamp(2.6rem,6vw,4.6rem) 0}
+.hero::after{content:"";position:absolute;inset:auto -12% -55% 40%;height:420px;background:radial-gradient(circle,rgba(242,166,59,.35),transparent 62%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:2}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 .hl{color:var(--accent)}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#dbe8f7;max-width:36em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none}
+.hero-tags li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);padding:.28rem .7rem;border-radius:999px;font-size:.85rem;color:#eaf3fc}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:10px;font-weight:600;border:1px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#3a2404;box-shadow:0 8px 22px rgba(242,166,59,.35)}
+.btn-primary:hover{background:#ffb74d}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.btn-line{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-line:hover{background:var(--accent-soft)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:18px;box-shadow:0 24px 50px rgba(0,0,0,.35);aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-badge{position:absolute;left:-10px;bottom:14px;background:#fff;color:var(--brand);border-radius:12px;padding:.6rem .9rem;font-size:.82rem;font-weight:700;box-shadow:var(--shadow);display:flex;align-items:center;gap:.5rem}
+.dot-live{width:9px;height:9px;border-radius:50%;background:#e5433a;box-shadow:0 0 0 4px rgba(229,67,58,.18);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.dot-live{animation:none}.btn:hover{transform:none}}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-kicker{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--brand-2);background:#e6f0fb;border-radius:999px;padding:.2rem .75rem;margin-bottom:.7rem}
+.section-head p{color:var(--ink-soft);margin-bottom:0}
+
+/* cards grid */
+.grid{display:grid;gap:1.25rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#bcd4ee}
+.card h3{color:var(--brand)}
+.card p{color:var(--ink-soft);margin-bottom:0;font-size:.96rem}
+.card .num{display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:8px;background:var(--accent-soft);color:#8a5a06;font-weight:800;font-size:.9rem;margin-bottom:.7rem}
+.icon-circle{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#e6f0fb,#cfe2f7);color:var(--brand);font-size:1.2rem;margin-bottom:.8rem}
+
+/* channel filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0;list-style:none}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;padding:.38rem .9rem;font-size:.88rem;cursor:pointer;transition:all .18s ease}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.4rem .75rem;min-width:min(100%,260px)}
+.search-box input{border:0;outline:none;font-size:.92rem;flex:1;background:transparent;color:var(--ink);padding:.2rem 0;font-family:inherit}
+.search-box span{color:var(--ink-soft);font-size:.95rem}
+
+.channel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.channel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease}
+.channel:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.channel img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.channel-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;gap:.4rem}
+.channel-body h3{font-size:1.05rem;margin-bottom:.1rem}
+.channel-body .meta{font-size:.82rem;color:var(--ink-soft);display:flex;gap:.6rem;flex-wrap:wrap}
+.channel-body p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.6rem;flex:1}
+.channel-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.live-pill{font-size:.75rem;font-weight:700;color:#b92b22;background:#fdeceb;border-radius:999px;padding:.18rem .6rem;display:inline-flex;align-items:center;gap:.35rem}
+.like-btn,.fav-btn{background:#fff;border:1px solid var(--line);border-radius:9px;padding:.35rem .7rem;font-size:.85rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:all .18s ease;font-family:inherit}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.like-btn.active{background:#fdeceb;border-color:#f3b6b1;color:#b92b22;font-weight:600}
+.fav-btn.active{background:var(--accent-soft);border-color:#f0cf9a;color:#8a5a06;font-weight:600}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* guide split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.steps{list-style:none;margin:0;padding:0;counter-reset:step}
+.steps li{position:relative;padding-left:3.1rem;margin-bottom:1.05rem;color:var(--ink-soft)}
+.steps li::before{counter-increment:step;content:counter(step);position:absolute;left:0;top:0;width:2.2rem;height:2.2rem;border-radius:10px;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.steps strong{color:var(--ink)}
+
+/* stats band */
+.band{background:linear-gradient(135deg,#0e3b6e,#1a6fc4);color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem)}
+.band-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.band-grid .num{font-size:clamp(1.7rem,3.6vw,2.4rem);font-weight:800;color:var(--accent);display:block;line-height:1.2}
+.band-grid .lbl{font-size:.9rem;color:#d6e6f8}
+.band-grid>div{border-right:1px solid rgba(255,255,255,.16)}
+.band-grid>div:last-child{border-right:0}
+
+/* faq */
+.faq-list{max-width:56rem;margin:0 auto;display:grid;gap:.75rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit}
+.faq-q:hover{background:#f7fafd}
+.faq-q .sign{flex:none;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--accent-soft);color:#8a5a06;display:grid;place-items:center;font-weight:700;transition:transform .2s ease}
+.faq-item[open] .sign{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem}
+.faq-a p:last-child{margin-bottom:0}
+
+/* article/comment */
+.comments{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.comment{display:flex;gap:.85rem;padding:.9rem 0;border-bottom:1px dashed var(--line)}
+.comment:last-child{border-bottom:0}
+.avatar{flex:none;width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.comment .who{font-weight:700;font-size:.92rem}
+.comment time{font-size:.78rem;color:#8494a5;margin-left:.5rem}
+.comment p{font-size:.92rem;color:var(--ink-soft);margin:.2rem 0 0}
+.comment-tools{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#16222f;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:300;box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:calc(100% - 2rem);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(14,59,110,.35);opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s ease;z-index:120}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-2)}
+
+/* footer */
+.site-footer{background:#0a2340;color:#c8d9ec;padding:clamp(2.2rem,5vw,3.4rem) 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#c8d9ec}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.92rem}
+.brand-blurb{font-size:.9rem;color:#a9c1da;max-width:32em}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#8fa9c4}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .grid-3,.channel-grid{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .band-grid{grid-template-columns:repeat(2,1fr)}
+  .band-grid>div:nth-child(2){border-right:0}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{flex-basis:100%;margin-left:0;display:none}
+  .nav.open{display:block}
+  .nav-list{flex-direction:column;gap:.2rem;padding:.4rem 0}
+  .nav-list a{padding:.6rem .7rem}
+  .grid-3,.grid-2,.channel-grid{grid-template-columns:1fr}
+  .band-grid{grid-template-columns:1fr;gap:1.4rem}
+  .band-grid>div{border-right:0;border-bottom:1px solid rgba(255,255,255,.16);padding-bottom:1rem}
+  .band-grid>div:last-child{border-bottom:0;padding-bottom:0}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{width:100%}
+  .hero-badge{left:8px}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"51tv直播",
+  "alternateName":"51tv直播在线观看免费版",
+  "url":"https://www.51tv-demo.example",
+  "description":"51tv直播在线观看免费版提供高清体育赛事与电视频道直播，支持手机、电脑、平板多终端在线观看。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.51tv-demo.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"51tv直播",
+  "url":"https://www.51tv-demo.example",
+  "description":"面向体育爱好者的在线直播观看平台，主打高清、稳定、多终端适配。",
+  "slogan":"清晰看直播，畅快每一场"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="51tv直播首页">
+      <span class="logo-mark" aria-hidden="true">51</span>
+      <span>51tv直播</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#channels">直播频道</a></li>
+        <li><a href="#features">平台优势</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#insight">赛事解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#voices">用户声音</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">51tv直播在线观看免费版，<span class="hl">高清赛事</span>随时开看</h1>
+        <p class="hero-lead">想找稳定流畅的在线直播入口？51tv直播在线观看免费版围绕体育赛事与热门频道搭建轻量页面，手机、平板、电脑都能直接打开，画质清晰、切换迅速，赛前预热、赛中观战、赛后回顾一站完成。</p>
+        <ul class="hero-tags">
+          <li>高清画质</li>
+          <li>多终端适配</li>
+          <li>赛事日程</li>
+          <li>热门频道</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">进入频道列表</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=70" alt="51tv直播在线观看免费版在大屏上播放体育赛事直播" width="900" height="563" loading="eager">
+        <div class="hero-badge"><span class="dot-live" aria-hidden="true"></span>直播进行中 · 清晰流畅</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">平台优势</span>
+        <h2 id="featuresTitle">为什么选择51tv直播在线观看免费版</h2>
+        <p>直播观看体验由画质、稳定、操作三件事共同决定。我们把这三件事拆开打磨，让每一次打开页面都能快速进入比赛节奏。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-circle" aria-hidden="true">◎</div>
+          <h3>高清画质与自适应码率</h3>
+          <p>针对不同网络环境提供多档清晰度，Wi-Fi下优先高清，移动网络自动平滑降码，减少卡顿与等待，让51tv直播的画面始终跟得上现场节奏。</p>
+        </article>
+        <article class="card">
+          <div class="icon-circle" aria-hidden="true">⇄</div>
+          <h3>多终端同步观看</h3>
+          <p>同账号可在手机、平板、电脑间切换，公交上看比分、回家投到大屏继续追，观看记录与收藏频道保持一致，不用反复寻找入口。</p>
+        </article>
+        <article class="card">
+          <div class="icon-circle" aria-hidden="true">⚡</div>
+          <h3>轻量页面即开即播</h3>
+          <p>页面结构精简、图片按需加载，弱网下也能快速呈现频道列表。打开51tv直播在线观看免费版无需复杂安装，点击即可进入直播画面。</p>
+        </article>
+        <article class="card">
+          <div class="icon-circle" aria-hidden="true">◷</div>
+          <h3>赛程提醒与回看</h3>
+          <p>关注喜欢的球队后，关键比赛开赛前会有提示；错过直播还能通过回看入口补课，比赛集锦与精彩片段按时间线整理，方便快速回查。</p>
+        </article>
+        <article class="card">
+          <div class="icon-circle" aria-hidden="true">☺</div>
+          <h3>简洁易用的界面</h3>
+          <p>频道分类清晰，体育、新闻、影视、少儿分区明确，长辈和孩子也能按图索骥。搜索框支持频道名与赛事关键词快速定位。</p>
+        </article>
+        <article class="card">
+          <div class="icon-circle" aria-hidden="true">✚</div>
+          <h3>持续更新的内容池</h3>
+          <p>频道与赛事条目按周更新，热门对决提前上架，冷门项目也有稳定入口。51tv直播在线观看免费版希望让每一种热爱都能找到观看位置。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Channels with filter + search + like/fav -->
+  <section id="channels" aria-labelledby="channelsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">直播频道</span>
+        <h2 id="channelsTitle">正在热播的频道与赛事入口</h2>
+        <p>按分类筛选，或在搜索框输入频道名、赛事关键词，即可在当前列表中快速过滤。点击收藏可把频道加入自己的常看清单。</p>
+      </div>
+
+      <div class="toolbar">
+        <ul class="chips" id="chips" aria-label="频道分类筛选">
+          <li><button class="chip" data-cat="all" aria-pressed="true">全部</button></li>
+          <li><button class="chip" data-cat="football" aria-pressed="false">足球</button></li>
+          <li><button class="chip" data-cat="basketball" aria-pressed="false">篮球</button></li>
+          <li><button class="chip" data-cat="other" aria-pressed="false">综合体育</button></li>
+          <li><button class="chip" data-cat="news" aria-pressed="false">新闻资讯</button></li>
+        </ul>
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label for="searchInput" class="skip">搜索频道</label>
+          <input id="searchInput" type="search" placeholder="搜索频道或赛事，如 足球 / 联赛" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="channel-grid" id="channelGrid">
+        <article class="channel" data-cat="football" data-name="绿茵足球联赛高清频道">
+          <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=700&q=70" alt="绿茵足球联赛高清频道直播画面" width="700" height="394" loading="lazy">
+          <div class="channel-body">
+            <h3>绿茵足球联赛高清频道</h3>
+            <div class="meta"><span>足球</span><span>19:35 开赛</span></div>
+            <p>覆盖国内外多个足球联赛，赛前阵容分析、赛中实时数据与赛后复盘连贯呈现，适合长期追赛的球迷。</p>
+            <div class="channel-foot">
+              <span class="live-pill"><span class="dot-live" aria-hidden="true"></span>直播中</span>
+              <div>
+                <button class="like-btn" data-count="1284" aria-pressed="false">♡ <span class="like-num">1284</span></button>
+                <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="channel" data-cat="basketball" data-name="热血篮球常规赛直播">
+          <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=700&q=70" alt="热血篮球常规赛直播在线观看画面" width="700" height="394" loading="lazy">
+          <div class="channel-body">
+            <h3>热血篮球常规赛直播</h3>
+            <div class="meta"><span>篮球</span><span>20:00 开赛</span></div>
+            <p>常规赛与季后赛关键场次同步跟进，配合技术统计面板，方便边看边判断攻防走势与球员状态。</p>
+            <div class="channel-foot">
+              <span class="live-pill"><span class="dot-live" aria-hidden="true"></span>直播中</span>
+              <div>
+                <button class="like-btn" data-count="962" aria-pressed="false">♡ <span class="like-num">962</span></button>
+                <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="channel" data-cat="other" data-name="综合体育赛事频道">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=700&q=70" alt="综合体育赛事频道田径与游泳直播画面" width="700" height="394" loading="lazy">
+          <div class="channel-body">
+            <h3>综合体育赛事频道</h3>
+            <div class="meta"><span>综合</span><span>全时段</span></div>
+            <p>田径、游泳、羽毛球、乒乓球等项目轮播与直播交替，适合想看多项目精彩瞬间的观众随手打开。</p>
+            <div class="channel-foot">
+              <span class="live-pill"><span class="dot-live" aria-hidden="true"></span>直播中</span>
+              <div>
+                <button class="like-btn" data-count="547" aria-pressed="false">♡ <span class="like-num">547</span></button>
+                <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="channel" data-cat="football" data-name="国际足球友谊赛频道">
+          <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=700&q=70" alt="国际足球友谊赛频道直播入口页画面" width="700" height="394" loading="lazy">
+          <div class="channel-body">
+            <h3>国际足球友谊赛频道</h3>
+            <div class="meta"><span>足球</span><span>次日 03:00</span></div>
+            <p>聚焦跨洲热身赛与邀请赛，赛前情报与球队轮换观察结合，适合想提前了解新阵容的球迷。</p>
+            <div class="channel-foot">
+              <span class="live-pill"><span class="dot-live" aria-hidden="true"></span>预约中</span>
+              <div>
+                <button class="like-btn" data-count="733" aria-pressed="false">♡ <span class="like-num">733</span></button>
+                <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="channel" data-cat="news" data-name="体坛资讯速递频道">
+          <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=700&q=70" alt="体坛资讯速递频道新闻播报画面" width="700" height="394" loading="lazy">
+          <div class="channel-body">
+            <h3>体坛资讯速递频道</h3>
+            <div class="meta"><span>新闻</span><span>整点更新</span></div>
+            <p>整点汇总赛事结果、转会动态与伤停信息，短时段高频更新，适合通勤路上快速了解体坛变化。</p>
+            <div class="channel-foot">
+              <span class="live-pill"><span class="dot-live" aria-hidden="true"></span>直播中</span>
+              <div>
+                <button class="like-btn" data-count="418" aria-pressed="false">♡ <span class="like-num">418</span></button>
+                <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="channel" data-cat="basketball" data-name="篮球三分挑战精选频道">
+          <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=700&q=70" alt="篮球三分挑战精选频道投篮集锦画面" width="700" height="394" loading="lazy">
+          <div class="channel-body">
+            <h3>篮球三分挑战精选频道</h3>
+            <div class="meta"><span>篮球</span><span>每日 21:00</span></div>
+            <p>精选三分大赛、技巧挑战与关键球合集，节奏明快，适合碎片时间观看，也方便新球迷认识球员特点。</p>
+            <div class="channel-foot">
+              <span class="live-pill"><span class="dot-live" aria-hidden="true"></span>直播中</span>
+              <div>
+                <button class="like-btn" data-count="655" aria-pressed="false">♡ <span class="like-num">655</span></button>
+                <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的频道，换个关键词试试，例如“足球”“篮球”“新闻”。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">观看指南</span>
+        <h2 id="guideTitle">三步进入51tv直播在线观看免费版</h2>
+        <p>第一次使用也不用摸索太久，按下面的顺序操作，基本可以在半分钟内进入想看的直播画面。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="观众在手机上打开51tv直播观看在线频道的场景" width="900" height="675" loading="lazy">
+        <ol class="steps">
+          <li><strong>选频道或搜赛事。</strong>在频道区按足球、篮球等分类浏览，也可以直接输入球队名或赛事名，列表会即时过滤。</li>
+          <li><strong>确认清晰度与网络。</strong>Wi-Fi环境建议高清，移动网络可切换流畅模式；若画面短暂缓冲，稍等几秒会自动恢复正常码率。</li>
+          <li><strong>收藏常看频道。</strong>点击收藏按钮后，频道会出现在你的常看清单，下次打开51tv直播在线观看免费版就能快速找到。</li>
+          <li><strong>关注赛程提醒。</strong>对次日凌晨的比赛设置提醒，开赛前会收到提示，避免错过关键场次。</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats band -->
+  <section aria-label="平台数据概览">
+    <div class="container">
+      <div class="band">
+        <div class="band-grid">
+          <div><span class="num">60+</span><span class="lbl">常驻直播频道</span></div>
+          <div><span class="num">12</span><span class="lbl">覆盖运动项目</span></div>
+          <div><span class="num">3</span><span class="lbl">终端同步观看</span></div>
+          <div><span class="num">24h</span><span class="lbl">全天候内容更新</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insight / articles -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">赛事解析</span>
+        <h2 id="insightTitle">本周值得关注的比赛与观看看点</h2>
+        <p>直播不只是看比分，赛前的状态对比、场中的节奏变化同样值得留意。下面几条观察角度，能帮你在观看时看得更明白。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>足球：中场控制决定比赛走向</h3>
+          <p>本轮焦点战中，两支球队都以中场逼抢见长。若一方能在前二十分钟建立控球优势，防线压力会明显减轻。观看时可留意双方后腰的接球位置，这往往比射门次数更能反映场上主动权的归属。51tv直播的高清画面便于观察无球跑动细节。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>篮球：三分命中率与轮换深度</h3>
+          <p>常规赛进入密集阶段，轮换深度成为胜负关键。外线手感好的一方容易拉开分差，但篮板保护不到位时优势很难维持。建议在第三节重点观察替补阵容的净胜分表现，这通常是比赛走势的分水岭。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>综合项目：短周期赛事的临场状态</h3>
+          <p>田径与游泳类项目赛程集中，预赛到决赛间隔短，选手的体能分配尤为关键。观看直播时可以对照分组名单，留意同组选手的出发反应与后半程配速，这些细节往往决定最终名次。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>观赛习惯：如何避免错过关键时段</h3>
+          <p>多数重要比赛集中在晚间与凌晨。建议提前一天在赛程列表中确认开赛时间，对凌晨场次设置提醒；若无法守候，可在次日通过回看与集锦快速补齐关键节点，既省时间又不漏重点。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-inline:auto">
+        <span class="section-kicker">常见问题</span>
+        <h2 id="faqTitle">关于51tv直播的常见疑问</h2>
+        <p>整理自用户反馈较多的问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary class="faq-q">51tv直播在线观看免费版需要安装软件吗？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a"><p>不需要复杂安装。通过浏览器打开页面即可浏览频道列表并进入直播画面，手机、平板、电脑都适用。若希望更快捷，可将页面加入桌面快捷方式，下次一键直达。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">观看时画面偶尔卡顿怎么办？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a"><p>先确认网络是否稳定，无线信号弱时可靠近路由器或切换至移动网络。其次可在播放器中手动切换到流畅清晰度，降低带宽占用。多数卡顿会在数秒内自动恢复。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">收藏的频道会一直保留吗？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a"><p>在当前浏览器下收藏状态会被记录，清理浏览器数据后需要重新收藏。建议同时关注对应赛事类别，以便在频道列表调整时仍能快速找到同类内容。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">凌晨的赛事错过直播还能看吗？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a"><p>可以在赛事详情页查看回看入口与精彩集锦。集锦一般会在赛后较短时间内更新，覆盖进球、关键判罚与赛后采访等节点，适合时间有限的观众快速补看。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">如何反馈播放异常或内容建议？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a"><p>页面底部提供反馈入口。描述问题时附上频道名称、发生时间与所用设备，有助于更快定位原因。我们会在核实后对播放线路与频道信息进行相应调整。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices + interactions -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">用户声音</span>
+        <h2 id="voicesTitle">观众怎么评价51tv直播的观看体验</h2>
+        <p>来自不同终端用户的使用感受，覆盖画质、操作与赛程提醒等细节。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="comments">
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div>
+              <div class="who">林先生 <time datetime="2026-12-01">12月1日</time></div>
+              <p>用平板看足球比赛很稳，切换清晰度很快，赛前的阵容信息也能直接看到，省得再开别的页面查。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div>
+              <div class="who">周女士 <time datetime="2026-11-29">11月29日</time></div>
+              <p>界面分类清楚，家里长辈自己就能找到新闻频道。搜索框输入“篮球”马上过滤，操作没有门槛。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div>
+              <div class="who">陈同学 <time datetime="2026-11-27">11月27日</time></div>
+              <p>宿舍网络一般，切到流畅模式后基本不卡。收藏了几个常看的频道，回宿舍直接点开就行。</p>
+            </div>
+          </div>
+          <div class="comment-tools">
+            <button class="btn btn-line" id="shareBtn" type="button">分享本页</button>
+            <button class="btn btn-line" id="copyBtn" type="button">复制链接</button>
+            <button class="btn btn-line" id="feedbackBtn" type="button">反馈问题</button>
+          </div>
+        </div>
+        <div class="comments">
+          <h3>你也可以留下观赛感受</h3>
+          <p style="color:var(--ink-soft);font-size:.95rem">提交后内容会显示在下方列表中，帮助我们了解不同网络与设备下的真实观看情况。</p>
+          <form id="commentForm" novalidate>
+            <label for="commentName" style="font-size:.88rem;font-weight:600">昵称</label>
+            <input id="commentName" type="text" maxlength="12" placeholder="如：球迷小王" style="width:100%;padding:.6rem .7rem;border:1px solid var(--line);border-radius:9px;margin:.3rem 0 .9rem;font-family:inherit;font-size:.92rem">
+            <label for="commentText" style="font-size:.88rem;font-weight:600">观赛感受</label>
+            <textarea id="commentText" rows="3" maxlength="120" placeholder="说说你看到的画质、操作或赛程体验……" style="width:100%;padding:.6rem .7rem;border:1px solid var(--line);border-radius:9px;margin:.3rem 0 .9rem;font-family:inherit;font-size:.92rem;resize:vertical"></textarea>
+            <button class="btn btn-primary" type="submit">提交感受</button>
+          </form>
+          <div id="latestComments" aria-live="polite" style="margin-top:1rem"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Closing text -->
+  <section aria-labelledby="closingTitle">
+    <div class="container">
+      <div class="section-head" style="max-width:none">
+        <h2 id="closingTitle">让每一场直播都看得清楚、看得顺心</h2>
+        <p>体育直播的魅力在于不可预知：一次反击、一个三分、最后一圈的加速，都可能改写结果。51tv直播在线观看免费版把频道入口、赛程提醒、回看与收藏整合在同一个页面里，减少来回切换的打扰，让注意力回到比赛本身。无论你使用手机在通勤路上看比分，还是在家用大屏追完整场，都希望这里能成为你顺手打开的观看入口。后续我们还会继续优化线路稳定性与频道分类，让“51tv直播”这几个字对应上更流畅的观赛记忆。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>51tv直播</h3>
+        <p class="brand-blurb">51tv直播在线观看免费版，聚焦高清体育赛事与热门电视频道，支持手机、平板、电脑多终端在线观看，力求清晰、稳定、易用。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#channels">直播频道</a></li>
+          <li><a href="#features">平台优势</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#insight">赛事解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门分类</h3>
+        <ul>
+          <li><a href="#channels">足球直播</a></li>
+          <li><a href="#channels">篮球直播</a></li>
+          <li><a href="#channels">综合体育</a></li>
+          <li><a href="#channels">体坛资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#voices">用户声音</a></li>
+          <li><button class="fav-btn" id="footerFeedback" type="button" style="padding:0;border:0;background:none;color:#c8d9ec">问题反馈</button></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51tv直播 内容演示页 · 关键词：51tv直播在线观看免费版</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 导航';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* ---------- Channel filter + search ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var channelGrid = document.getElementById('channelGrid');
+  var channels = Array.prototype.slice.call(document.querySelectorAll('.channel'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    channels.forEach(function(card){
+      var catOk = (activeCat === 'all') || (card.dataset.cat === activeCat);
+      var nameOk = !q || card.dataset.name.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && nameOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      chips.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeCat = btn.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- Like buttons ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var count = parseInt(numEl.textContent, 10);
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      numEl.textContent = active ? (count + 1) : (count - 1);
+      btn.firstChild.nodeValue = active ? '♥ ' : '♡ ';
+      showToast(active ? '已点赞该频道' : '已取消点赞');
+    });
+  });
+
+  /* ---------- Favourite buttons ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.fav-btn'), function(btn){
+    if(btn.id === 'footerFeedback') return;
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      showToast(active ? '频道已加入常看清单' : '已取消收藏');
+    });
+  });
+
+  /* ---------- Copy link ---------- */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可粘贴分享'); }
+    function fail(){ showToast('复制失败，请手动复制地址栏链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fail);
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ fail(); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- Share ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = {
+      title: '51tv直播在线观看免费版',
+      text: '高清体育赛事与热门频道在线观看，多终端适配。',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).then(function(){
+        showToast('已调起分享');
+      }).catch(function(){});
+    }else{
+      showToast('可复制页面链接后分享给朋友');
+    }
+  });
+
+  /* ---------- Feedback modal (simple prompt) ---------- */
+  var feedbackModal = document.createElement('div');
+  feedbackModal.style.cssText = 'position:fixed;inset:0;background:rgba(10,35,64,.55);display:none;place-items:center;z-index:400;padding:1rem';
+  feedbackModal.innerHTML = '<div style="background:#fff;border-radius:14px;max-width:420px;width:100%;padding:1.4rem;box-shadow:0 20px 50px rgba(0,0,0,.28)">' +
+    '<h3 style="color:#0e3b6e;margin-bottom:.5rem">反馈问题</h3>' +
+    '<p style="color:#4a5a6b;font-size:.9rem;margin-bottom:.8rem">请简要描述遇到的问题，我们会尽快核实处理。</p>' +
+    '<textarea id="fbText" rows="3" maxlength="150" placeholder="如：某频道播放缓冲较频繁……" style="width:100%;padding:.6rem;border:1px solid #dbe4ee;border-radius:9px;font-family:inherit;font-size:.92rem;resize:vertical"></textarea>' +
+    '<div style="display:flex;gap:.6rem;justify-content:flex-end;margin-top:.9rem">' +
+    '<button type="button" id="fbCancel" class="btn btn-line">取消</button>' +
+    '<button type="button" id="fbSend" class="btn btn-primary">提交反馈</button>' +
+    '</div></div>';
+  document.body.appendChild(feedbackModal);
+  var fbText = feedbackModal.querySelector('#fbText');
+
+  function openFeedback(){
+    feedbackModal.style.display = 'grid';
+    fbText.value = '';
+    setTimeout(function(){ fbText.focus(); }, 50);
+  }
+  function closeFeedback(){ feedbackModal.style.display = 'none'; }
+  document.getElementById('feedbackBtn').addEventListener('click', openFeedback);
+  document.getElementById('footerFeedback').addEventListener('click', openFeedback);
+  feedbackModal.querySelector('#fbCancel').addEventListener('click', closeFeedback);
+  feedbackModal.addEventListener('click', function(e){ if(e.target === feedbackModal) closeFeedback(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeFeedback(); });
+  feedbackModal.querySelector('#fbSend').addEventListener('click', function(){
+    if(!fbText.value.trim()){
+      showToast('请先填写反馈内容');
+      fbText.focus();
+      return;
+    }
+    closeFeedback();
+    showToast('反馈已提交，感谢你的帮助');
+  });
+
+  /* ---------- Comment form ---------- */
+  var commentForm = document.getElementById('commentForm');
+  var latestComments = document.getElementById('latestComments');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('commentName').value.trim() || '热心观众';
+    var text = document.getElementById('commentText').value.trim();
+    if(!text){
+      showToast('请填写观赛感受后再提交');
+      return;
+    }
+    var wrap = document.createElement('div');
+    wrap.className = 'comment';
+    var av = document.createElement('div');
+    av.className = 'avatar';
+    av.setAttribute('aria-hidden','true');
+    av.textContent = name.charAt(0);
+    var body = document.createElement('div');
+    var who = document.createElement('div');
+    who.className = 'who';
+    who.textContent = name + ' ';
+    var t = document.createElement('time');
+    t.textContent = '刚刚';
+    var p = document.createElement('p');
+    p.textContent = text;
+    who.appendChild(t);
+    body.appendChild(who);
+    body.appendChild(p);
+    wrap.appendChild(av);
+    wrap.appendChild(body);
+    latestComments.prepend(wrap);
+    commentForm.reset();
+    showToast('感谢分享，你的感受已显示');
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
